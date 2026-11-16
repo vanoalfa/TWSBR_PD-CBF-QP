@@ -9639,3 +9639,284 @@ Attempted to execute OS command:
 2026-11-06 13:09:19,986 | INFO | atera | torsi jenuh lebih dari 2 s (robot diangkat / tertahan?) -> tersimpan PERCOBAAN 20261106_130919_COBA PD_PERCOBAAN KE-13
 2026-11-06 13:09:19,987 | INFO | atera | KOMET: torsi jenuh lebih dari 2 s (robot diangkat / tertahan?) | tersimpan: PERCOBAAN 20261106_130919_COBA PD_PERCOBAAN KE-13
 2026-11-06 13:09:53,737 | INFO | atera | Dihentikan dari keyboard
+2026-11-12 15:05:41,435 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:05:41,489 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-12 15:05:41,493 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-12 15:05:41,547 | INFO | ddsm115 | motor kanan siap (mode current loop)
+2026-11-12 15:05:41,634 | INFO | atera | Menyiapkan CBF-QP (solver acados) ...
+2026-11-12 15:05:45,895 | INFO | atera | Dihentikan dari keyboard
+2026-11-12 15:05:55,861 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:05:55,915 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-12 15:05:55,916 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-12 15:05:55,970 | INFO | ddsm115 | motor kanan siap (mode current loop)
+2026-11-12 15:05:56,049 | INFO | atera | Menyiapkan CBF-QP (solver acados) ...
+2026-11-12 15:05:59,308 | INFO | atera | Menyiapkan plot realtime untuk laptop ...
+2026-11-12 15:05:59,308 | INFO | atera | plot realtime: menunggu laptop di 10.238.219.54:5005
+2026-11-12 15:05:59,308 | INFO | atera | Hardware siap. Tekan Tombol Y untuk kalibrasi.
+2026-11-12 15:05:59,578 | INFO | atera | Roda sudah mati.
+2026-11-12 15:06:04,984 | INFO | atera | Roda sudah mati.
+2026-11-12 15:06:20,756 | INFO | atera | Kalibrasi IMU ... jaga robot tidak bergerak dan TEGAK di titik seimbang.
+2026-11-12 15:06:25,662 | INFO | atera | Kalibrasi selesai (sudut nol -3.67 deg, s = 0 di sini). Tekan MULAI.
+2026-11-12 15:06:26,269 | INFO | atera | Kalibrasi IMU ... jaga robot tidak bergerak dan TEGAK di titik seimbang.
+2026-11-12 15:06:31,184 | INFO | atera | Kalibrasi selesai (sudut nol -3.11 deg, s = 0 di sini). Tekan MULAI.
+2026-11-12 15:06:34,808 | INFO | atera | Mode kontrol: PD+CBF
+2026-11-12 15:06:41,918 | INFO | atera | Balancing, mode PD+CBF, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-12 15:07:12,821 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:07:12,952 | INFO | atera | motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 -> tersimpan PERCOBAAN 20261112_150712_COBA PD+CBF_PERCOBAAN KE-01
+2026-11-12 15:07:12,952 | INFO | atera | GANGGUAN: motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 | tersimpan: PERCOBAAN 20261112_150712_COBA PD+CBF_PERCOBAAN KE-01
+2026-11-12 15:07:12,956 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:07:13,200 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:07:14,959 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:07:15,202 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:07:16,962 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:07:17,016 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-12 15:07:17,016 | INFO | atera | Kedua motor siap.
+2026-11-12 15:07:18,711 | INFO | atera | MULAI ditolak: tegakkan robot dulu (|psi| harus < 15 deg)
+2026-11-12 15:07:19,791 | INFO | atera | Balancing, mode PD+CBF, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-12 15:08:39,830 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:39,956 | INFO | atera | motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 -> tersimpan PERCOBAAN 20261112_150839_COBA PD+CBF_PERCOBAAN KE-02
+2026-11-12 15:08:39,956 | INFO | atera | GANGGUAN: motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 | tersimpan: PERCOBAAN 20261112_150839_COBA PD+CBF_PERCOBAAN KE-02
+2026-11-12 15:08:39,961 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:08:40,097 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-12 15:08:40,097 | INFO | atera | Kedua motor siap.
+2026-11-12 15:08:40,317 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:41,966 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:08:42,209 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:43,968 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:08:44,211 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:44,287 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:44,822 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:45,787 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:45,972 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:08:46,215 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:46,981 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:47,977 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:08:48,220 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:56,067 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:08:56,310 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:08:58,072 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:08:58,315 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:00,077 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:09:00,320 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:00,321 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:01,301 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:02,082 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:09:02,325 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:02,326 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:04,087 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:09:04,330 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:05,781 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:06,092 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:09:06,335 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:08,096 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:09:08,232 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-12 15:09:08,233 | INFO | atera | Kedua motor siap.
+2026-11-12 15:09:08,655 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:10,100 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:09:10,155 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-12 15:09:10,155 | INFO | atera | Kedua motor siap.
+2026-11-12 15:09:10,394 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-12 15:09:12,100 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-12 15:09:12,154 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-12 15:09:12,154 | INFO | atera | Kedua motor siap.
+2026-11-12 15:09:14,697 | INFO | atera | Balancing, mode PD+CBF, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-12 15:10:15,211 | INFO | atera | plot realtime: laptop 10.238.219.177 tersambung
+2026-11-12 15:15:30,555 | INFO | atera | Mode BALANCING: Kp_theta aktif, setpoint roda di sini (s = 0, arah sekarang). B = DIAM.
+2026-11-12 15:16:14,437 | INFO | atera | Mode DIAM: Kp_theta mati.
+2026-11-12 15:16:17,497 | INFO | atera | Mode BALANCING: Kp_theta aktif, setpoint roda di sini (s = 0, arah sekarang). B = DIAM.
+2026-11-12 15:23:00,731 | INFO | atera | plot realtime: laptop 10.238.219.177 terputus (ConnectionResetError)
+2026-11-12 15:28:09,539 | INFO | atera | Roda dimatikan. -> tersimpan PERCOBAAN 20261112_152809_COBA PD+CBF_PERCOBAAN KE-03
+2026-11-12 15:28:09,539 | INFO | atera | Roda dimatikan. | tersimpan: PERCOBAAN 20261112_152809_COBA PD+CBF_PERCOBAAN KE-03
+2026-11-16 10:54:58,620 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:54:58,675 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 10:54:58,680 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-16 10:54:58,734 | INFO | ddsm115 | motor kanan siap (mode current loop)
+2026-11-16 10:54:58,825 | INFO | atera | Menyiapkan CBF-QP (solver acados) ...
+2026-11-16 10:55:03,120 | INFO | atera | Hardware siap. Tekan Tombol Y untuk kalibrasi.
+2026-11-16 10:55:08,145 | INFO | atera | Mode kontrol: PD+CBF
+2026-11-16 10:55:11,581 | INFO | atera | Mode kontrol: PD
+2026-11-16 10:55:12,144 | INFO | atera | Mode kontrol: PD+CBF
+2026-11-16 10:55:16,596 | INFO | atera | Dihentikan dari keyboard
+2026-11-16 10:57:33,402 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:57:33,456 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 10:57:33,457 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-16 10:57:33,511 | INFO | ddsm115 | motor kanan siap (mode current loop)
+2026-11-16 10:57:33,589 | INFO | atera | Menyiapkan CBF-QP (solver acados) ...
+2026-11-16 10:57:37,638 | INFO | atera | Hardware siap. Tekan Tombol Y untuk kalibrasi.
+2026-11-16 10:57:44,570 | INFO | atera | Kalibrasi IMU ... jaga robot tidak bergerak dan TEGAK di titik seimbang.
+2026-11-16 10:57:49,505 | INFO | atera | Kalibrasi selesai (sudut nol -3.13 deg, s = 0 di sini). Tekan MULAI.
+2026-11-16 10:57:52,815 | INFO | atera | Kalibrasi IMU ... jaga robot tidak bergerak dan TEGAK di titik seimbang.
+2026-11-16 10:57:57,741 | INFO | atera | Kalibrasi selesai (sudut nol -2.62 deg, s = 0 di sini). Tekan MULAI.
+2026-11-16 10:58:01,122 | INFO | atera | Kalibrasi IMU ... jaga robot tidak bergerak dan TEGAK di titik seimbang.
+2026-11-16 10:58:06,046 | INFO | atera | Kalibrasi selesai (sudut nol -2.63 deg, s = 0 di sini). Tekan MULAI.
+2026-11-16 10:58:46,268 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:58:46,273 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:58:46,515 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:58:48,277 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:58:48,520 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:58:50,281 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:58:50,525 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:58:52,286 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:58:52,530 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:58:54,291 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:58:54,534 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:58:56,296 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:58:56,539 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:58:58,296 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:58:58,539 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:00,296 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:00,539 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:02,296 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:02,350 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 10:59:02,350 | INFO | atera | Kedua motor siap.
+2026-11-16 10:59:34,243 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:34,248 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:34,491 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:36,253 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:36,307 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 10:59:36,307 | INFO | atera | Kedua motor siap.
+2026-11-16 10:59:44,183 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:44,189 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:44,324 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 10:59:44,324 | INFO | atera | Kedua motor siap.
+2026-11-16 10:59:44,909 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:45,889 | INFO | atera | MULAI ditolak: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:46,189 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:46,432 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:48,193 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:48,248 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 10:59:48,248 | INFO | atera | Kedua motor siap.
+2026-11-16 10:59:50,690 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:50,695 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:50,938 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:52,700 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:52,754 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 10:59:52,755 | INFO | atera | Kedua motor siap.
+2026-11-16 10:59:54,420 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 10:59:56,531 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:56,659 | INFO | atera | motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 -> tersimpan PERCOBAAN 20261116_105956_COBA PD_PERCOBAAN KE-01
+2026-11-16 10:59:56,659 | INFO | atera | GANGGUAN: motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 | tersimpan: PERCOBAAN 20261116_105956_COBA PD_PERCOBAAN KE-01
+2026-11-16 10:59:56,664 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:56,907 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 10:59:58,666 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 10:59:58,910 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:00,670 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:00,912 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:02,674 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:02,917 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:04,674 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:04,918 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:06,675 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:06,918 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:08,675 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:08,729 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:00:08,729 | INFO | atera | Kedua motor siap.
+2026-11-16 11:00:09,174 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:10,675 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:10,729 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:00:10,729 | INFO | atera | Kedua motor siap.
+2026-11-16 11:00:11,781 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:12,676 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:12,730 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:00:12,730 | INFO | atera | Kedua motor siap.
+2026-11-16 11:00:17,108 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:17,109 | ERROR | ddsm115 | motor kanan: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:17,115 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:17,358 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:17,362 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-16 11:00:17,605 | ERROR | ddsm115 | motor kanan: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:19,117 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:19,360 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:19,364 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-16 11:00:19,607 | ERROR | ddsm115 | motor kanan: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:00:21,118 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:00:21,172 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:00:21,176 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-16 11:00:21,230 | INFO | ddsm115 | motor kanan siap (mode current loop)
+2026-11-16 11:00:21,230 | INFO | atera | Kedua motor siap.
+2026-11-16 11:00:22,890 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:00:28,333 | INFO | atera | Roda dimatikan. -> tersimpan PERCOBAAN 20261116_110028_COBA PD_PERCOBAAN KE-02
+2026-11-16 11:00:28,334 | INFO | atera | Roda dimatikan. | tersimpan: PERCOBAAN 20261116_110028_COBA PD_PERCOBAAN KE-02
+2026-11-16 11:00:36,883 | INFO | atera | Kalibrasi IMU ... jaga robot tidak bergerak dan TEGAK di titik seimbang.
+2026-11-16 11:00:41,798 | INFO | atera | Kalibrasi selesai (sudut nol -2.56 deg, s = 0 di sini). Tekan MULAI.
+2026-11-16 11:01:15,826 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:01:18,968 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:01:18,983 | INFO | atera | motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 -> tersimpan PERCOBAAN 20261116_110118_COBA PD_PERCOBAAN KE-03
+2026-11-16 11:01:18,984 | INFO | atera | GANGGUAN: motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 | tersimpan: PERCOBAAN 20261116_110118_COBA PD_PERCOBAAN KE-03
+2026-11-16 11:01:18,987 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:01:19,041 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:01:19,042 | INFO | atera | Kedua motor siap.
+2026-11-16 11:01:19,477 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:01:20,990 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:01:21,044 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:01:21,044 | INFO | atera | Kedua motor siap.
+2026-11-16 11:01:22,270 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:01:23,615 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:01:23,632 | INFO | atera | motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 -> tersimpan PERCOBAAN 20261116_110123_COBA PD_PERCOBAAN KE-04
+2026-11-16 11:01:23,633 | INFO | atera | GANGGUAN: motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 | tersimpan: PERCOBAAN 20261116_110123_COBA PD_PERCOBAAN KE-04
+2026-11-16 11:01:23,637 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:01:23,692 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:01:23,692 | INFO | atera | Kedua motor siap.
+2026-11-16 11:01:24,534 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:01:27,384 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:01:27,458 | INFO | atera | motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 -> tersimpan PERCOBAAN 20261116_110127_COBA PD_PERCOBAAN KE-05
+2026-11-16 11:01:27,458 | INFO | atera | GANGGUAN: motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 | tersimpan: PERCOBAAN 20261116_110127_COBA PD_PERCOBAAN KE-05
+2026-11-16 11:01:27,463 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:01:27,712 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:01:29,466 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:01:29,520 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:01:29,520 | INFO | atera | Kedua motor siap.
+2026-11-16 11:01:30,641 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:01:33,776 | INFO | atera | Mode BALANCING: Kp_theta aktif, setpoint roda di sini (s = 0, arah sekarang). B = DIAM.
+2026-11-16 11:03:31,414 | INFO | atera | Roda dimatikan. -> tersimpan PERCOBAAN 20261116_110331_COBA PD_PERCOBAAN KE-06
+2026-11-16 11:03:31,415 | INFO | atera | Roda dimatikan. | tersimpan: PERCOBAAN 20261116_110331_COBA PD_PERCOBAAN KE-06
+2026-11-16 11:03:41,072 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:03:43,089 | INFO | atera | torsi jenuh lebih dari 2 s (robot diangkat / tertahan?) -> tersimpan PERCOBAAN 20261116_110343_COBA PD_PERCOBAAN KE-07
+2026-11-16 11:03:43,090 | INFO | atera | KOMET: torsi jenuh lebih dari 2 s (robot diangkat / tertahan?) | tersimpan: PERCOBAAN 20261116_110343_COBA PD_PERCOBAAN KE-07
+2026-11-16 11:03:48,437 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:03:50,504 | INFO | atera | torsi jenuh lebih dari 2 s (robot diangkat / tertahan?) -> tersimpan PERCOBAAN 20261116_110350_COBA PD_PERCOBAAN KE-08
+2026-11-16 11:03:50,505 | INFO | atera | KOMET: torsi jenuh lebih dari 2 s (robot diangkat / tertahan?) | tersimpan: PERCOBAAN 20261116_110350_COBA PD_PERCOBAAN KE-08
+2026-11-16 11:03:55,829 | INFO | atera | Balancing, mode PD, gerak DIAM. D-Pad = gerak / belok, B = BALANCING, A = BEBAS, L3 = PENGUJIAN mulai / selesai, X = roda mati.
+2026-11-16 11:03:56,029 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:03:56,129 | INFO | atera | motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 -> tersimpan PERCOBAAN 20261116_110356_COBA PD_PERCOBAAN KE-09
+2026-11-16 11:03:56,130 | INFO | atera | GANGGUAN: motor: motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1 | tersimpan: PERCOBAAN 20261116_110356_COBA PD_PERCOBAAN KE-09
+2026-11-16 11:03:56,135 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:03:56,379 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:03:58,138 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:03:58,193 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:03:58,193 | INFO | atera | Kedua motor siap.
+2026-11-16 11:03:58,386 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:00,142 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:04:00,385 | ERROR | ddsm115 | motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:00,965 | INFO | atera | MULAI ditolak: motor kiri: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:02,146 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:04:02,200 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:04:02,200 | INFO | atera | Kedua motor siap.
+2026-11-16 11:04:02,542 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:04,149 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:04:04,203 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:04:04,203 | INFO | atera | Kedua motor siap.
+2026-11-16 11:04:04,883 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:05,437 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:05,448 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:05,488 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:05,893 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:07,457 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:08,004 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:11,131 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:11,136 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:04:11,271 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:04:11,271 | INFO | atera | Kedua motor siap.
+2026-11-16 11:04:11,275 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:11,473 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:12,019 | INFO | atera | Roda sudah mati.
+2026-11-16 11:04:25,311 | ERROR | ddsm115 | motor kiri: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:25,316 | INFO | ddsm115 | motor kiri dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30065203-if00
+2026-11-16 11:04:25,370 | INFO | ddsm115 | motor kiri siap (mode current loop)
+2026-11-16 11:04:25,370 | INFO | atera | Kedua motor siap.
+2026-11-16 11:04:36,147 | ERROR | ddsm115 | motor kanan: 6 kali gagal berturut-turut: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:36,153 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-16 11:04:36,396 | ERROR | ddsm115 | motor kanan: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:38,156 | INFO | ddsm115 | motor kanan dibuka di /dev/serial/by-id/usb-1a86_USB_Single_Serial_5A30058884-if00
+2026-11-16 11:04:38,399 | ERROR | ddsm115 | motor kanan: tidak ada balasan (0/10 byte) -> catu daya motor (12-24 V) mati, kabel RS485 A/B lepas atau tertukar, atau ID motor bukan 1
+2026-11-16 11:04:39,366 | INFO | atera | Dihentikan dari keyboard
